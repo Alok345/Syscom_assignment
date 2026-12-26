@@ -5,7 +5,7 @@ typedef struct{
   float price;
   int stock;
 }IceCreamFlavour;
-void displayMenu(IceCreamFlavour flavours[], int numFlavours){{
+void displayMenu(IceCreamFlavour flavours[], int numFlavours){
   printf("Available Ice Cream Flavours:\n");
   for(int i=0; i<numFlavours; i++){
     printf("%d. %s - $%.2f (Stock: %d)\n", i+1, flavours[i].name, flavours[i].price, flavours[i].stock);
